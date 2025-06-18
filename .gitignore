@@ -13,13 +13,11 @@ yarn-error.log
 /.vercel/
 
 # Environment variables
-.env.local
 .env.development.local
 .env.test.local
 .env.production.local
 
 # IDE files
-.vscode/
 .idea/
 *.iml
 
@@ -34,5 +32,8 @@ package-lock.json
 .DS_Store
 
 # Environment files
-.env
 .env*.local
+temp_auto_push.bat
+temp_interactive_push.bat
+branch_structure.json
+config.bat
